@@ -1,0 +1,16 @@
+id,name,email,age,city,country,occupation,salary,join_date
+1,John Smith,john.smith@email.com,28,New York,USA,Software Engineer,75000,2022-03-15
+2,Emma Johnson,emma.j@email.com,32,London,UK,Data Scientist,68000,2021-07-22
+3,Michael Chen,m.chen@email.com,26,Toronto,Canada,Web Developer,58000,2023-01-10
+4,Sarah Williams,sarah.w@email.com,35,Sydney,Australia,Product Manager,82000,2020-11-05
+5,David Brown,d.brown@email.com,29,Berlin,Germany,UX Designer,61000,2022-09-18
+6,Lisa Garcia,lisa.garcia@email.com,31,Madrid,Spain,Marketing Manager,55000,2021-12-03
+7,James Wilson,j.wilson@email.com,27,Dublin,Ireland,DevOps Engineer,70000,2023-04-12
+8,Maria Rodriguez,maria.r@email.com,33,Mexico City,Mexico,Business Analyst,48000,2020-08-27
+9,Alex Thompson,alex.t@email.com,30,Vancouver,Canada,Full Stack Developer,72000,2022-06-14
+10,Sophie Martin,sophie.m@email.com,25,Paris,France,Graphic Designer,45000,2023-02-28
+11,Robert Lee,robert.lee@email.com,34,Singapore,Singapore,Data Engineer,78000,2021-05-19
+12,Anna Kowalski,anna.k@email.com,28,Warsaw,Poland,Software Architect,65000,2022-10-07
+13,Carlos Santos,carlos.s@email.com,36,São Paulo,Brazil,Project Manager,52000,2020-04-15
+14,Yuki Tanaka,yuki.t@email.com,29,Tokyo,Japan,AI Researcher,85000,2021-09-11
+15,Oliver Anderson,oliver.a@email.com,31,Stockholm,Sweden,Cybersecurity Specialist,74000,2022-12-01

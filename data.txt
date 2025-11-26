@@ -1,0 +1,28 @@
+# Reading entire file
+with open("data.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+# Reading line by line
+with open("data.txt", "r") as file:
+    for line in file:
+        print(line.strip())  # strip() removes newline characters
+
+# Reading all lines into a list
+with open("data.txt", "r") as file:
+    lines = file.readlines()
+    # lines is a list: ["line 1\n", "line 2\n", ...]
+
+# Writing to a file (overwrites existing content)
+with open("output.txt", "w") as file:
+    file.write("Hello, World!\n")
+    file.write("This is a new line.\n")
+
+# Appending to a file
+with open("output.txt", "a") as file:
+    file.write("This line is appended.\n")
+
+# Writing multiple lines
+lines = ["First line\n", "Second line\n", "Third line\n"]
+with open("output.txt", "w") as file:
+    file.writelines(lines)
